@@ -1,0 +1,67 @@
+.contactus__container {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: 4rem 2rem;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .contactus__heading {
+    font-family: var(--font-base);
+    color: var(--color-golden);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .contactus__description {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: var(--color-white);
+  }
+  
+  .contactus__form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  
+  .contactus__input, .contactus__textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 1px solid var(--color-golden);
+    border-radius: 6px;
+    background-color: transparent;
+    color: var(--color-white);
+  }
+  
+  .contactus__textarea {
+    min-height: 150px;
+    resize: vertical;
+  }
+  
+  .contactus__button {
+    padding: 0.75rem 2rem;
+    font-size: 1.1rem;
+    background-color: var(--color-golden);
+    color: var(--color-black);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .contactus__button:hover {
+    background-color: var(--color-crimson);
+    color: var(--color-white);
+  }
+  
+  @media screen and (max-width: 600px) {
+    .contactus__input, .contactus__textarea {
+      width: 90%;
+    }
+  }
+  
